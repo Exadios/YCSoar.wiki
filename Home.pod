@@ -1,0 +1,4 @@
+=head1 =head1 =head1 YCSoar Home Page.
+=head2 =head2 =head2 Introduction
+
+A short rational.
